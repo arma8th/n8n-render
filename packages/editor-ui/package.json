@@ -69,7 +69,7 @@
     "vue": "catalog:frontend",
     "vue-agile": "^2.0.0",
     "vue-chartjs": "^5.2.0",
-    "vue-i18n": "^9.2.2",
+    "vue-i18n": "^11.4.22",
     "vue-json-pretty": "2.2.4",
     "vue-markdown-render": "catalog:frontend",
     "vue-router": "^4.2.2",
