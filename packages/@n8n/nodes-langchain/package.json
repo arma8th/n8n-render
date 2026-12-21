@@ -171,7 +171,7 @@
     "json-schema-to-zod": "2.1.0",
     "langchain": "0.2.11",
     "lodash": "catalog:",
-    "mammoth": "1.7.2",
+    "mammoth": "1.12.3",
     "n8n-nodes-base": "workspace:*",
     "n8n-workflow": "workspace:*",
     "openai": "4.53.0",
